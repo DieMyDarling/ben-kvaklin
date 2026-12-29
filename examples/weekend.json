@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "members": [{"user_id":"Ada"}, {"user_id":"Bo"}, {"user_id":"Cy"}],
+  "purchases": [
+    {"payer_id":"Ada", "amount":"90"},
+    {"payer_id":"Bo", "amount":"30"},
+    {"payer_id":"Ada", "beneficiary_id":"Cy", "amount":"12"}
+  ],
+  "payments": [{"sender_id":"Cy", "receiver_id":"Ada", "base_amount":"20"}]
+}

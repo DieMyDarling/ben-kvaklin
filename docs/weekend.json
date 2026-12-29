@@ -1,0 +1,43 @@
+{
+  "currency": "USD",
+  "total": "132",
+  "rounding_places": 2,
+  "common": "120",
+  "individual": "12",
+  "members": [
+    {
+      "user_id": "Ada",
+      "paid": "102",
+      "share": "40",
+      "balance": "42",
+      "creditor": true
+    },
+    {
+      "user_id": "Bo",
+      "paid": "30",
+      "share": "40",
+      "balance": "10",
+      "creditor": false
+    },
+    {
+      "user_id": "Cy",
+      "paid": "0",
+      "share": "52",
+      "balance": "32",
+      "creditor": false
+    }
+  ],
+  "transfers": [
+    {
+      "from_user_id": "Bo",
+      "to_user_id": "Ada",
+      "amount": "10"
+    },
+    {
+      "from_user_id": "Cy",
+      "to_user_id": "Ada",
+      "amount": "32"
+    }
+  ],
+  "rounding_remainder": false
+}

@@ -1,0 +1,6 @@
+{
+  "currency": "EUR",
+  "members": [{"user_id":"Jo"}, {"user_id":"Sam"}],
+  "purchases": [{"payer_id":"Jo", "amount":"24.50"}],
+  "payments": [{"sender_id":"Sam", "receiver_id":"Jo", "base_amount":"15"}]
+}

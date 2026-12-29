@@ -1,0 +1,5 @@
+{
+  "currency": "IDR",
+  "members": [{"user_id":"Rani"}, {"user_id":"Ayu"}, {"user_id":"Budi"}],
+  "purchases": [{"payer_id":"Ayu", "amount":"100000"}]
+}
